@@ -1,0 +1,15 @@
+The creation of MFCL was largely the result of a coincidence, but it is precisely this coincidence that has shaped MFCL as we know it today.
+# Forbric
+Before delving into the history of this, it is worth learning about a figure who emerged in China and is often likened to the ‘Qin Shi Huang of MC’: ‘RayT_RT’.
+He used AI to create a mod loader (not a mod itself) that allows Forge, NeoForge and Fabric mods to ‘load correctly’ in version 26.2.
+https://github.com/Ray-T-r/Minecraft-Forbric-mod-loader
+I’m not going to discuss here whether it is right or wrong to use AI to create mods. After all, this mod itself is already the subject of considerable controversy.
+However, because of this, I began an experiment: ‘If I were to create a mod loader like this, how would I go about it?’
+# NeoForbric
+And the result of this experiment is NeoForbric. However, whilst listening to people’s views on this mod, I came across two different perspectives. One was that the idea was good, but that putting it into practice might prove somewhat difficult. The other, however, was something I simply could not accept. Before I discuss this, I need to rewind a little—to the time before I decided to create NeoForbric.
+https://github.com/gengyoubo/NeoForbric
+# TC4
+It was shortly after the Forbric incident that I was commissioned to investigate a matter. There had recently been reports online of a port of TC4, and I was asked to look into whether the port had been authorised by the author, and then to gather some evidence. During this time, I raised the following idea in the development group: ‘Is it possible to play the game in 1.20.1 without modifying the TC4 source code (in accordance with the TC4 licence)?’ Then, a person named A (a pseudonym) effortlessly demonstrated that this was possible, and even provided a mod. It was only then that I realised the extent of the TC series ports might be far more serious than I had imagined. I then asked, ‘Isn’t that still a port?’ I suggested that if, instead of altering the source code, one were to modify Forge’s source code (after all, Forge is open-source), then a port might be possible. At this point, the developer said, ‘I used to think that too, but it’s too difficult. That’s why I didn’t do it.’ A then replied, ‘Things have changed significantly since then, particularly around version 1.13 onwards; it’s simply impossible now’ (which also laid the groundwork for TC4-Modern). I said I’d worked on things like NeoForbric, so why couldn’t it be done? Then he said something that still makes me feel particularly sad to this day.
+"This thing of yours isn’t even as good as Forbric."
+I hadn’t realised he was that sort of person, so I said, ‘People who use AI to make themselves look clever, but who actually know nothing about development, will probably never understand mod developers,’ and then left the group. Although I may have gone a bit too far, I don’t regret saying it.
+# 
